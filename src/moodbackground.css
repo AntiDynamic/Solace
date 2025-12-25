@@ -1,0 +1,475 @@
+.mood-bg {
+  min-height: 100vh;
+  background-size: 300% 300%;
+
+  --bg-speed: 14s;
+  --bg-x: 100%;
+  --bg-y: 50%;
+
+  animation: moodFlow var(--bg-speed) ease-in-out infinite;
+  transition: background 0.8s ease, color 0.5s ease;
+  font-family: var(--ui-font);
+}
+
+@keyframes moodFlow {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: var(--bg-x) var(--bg-y); }
+  100% { background-position: 0% 50%; }
+}
+
+
+.bg-calm {
+  --bg-speed: 22s;
+  --bg-x: 50%;
+  --bg-y: 100%;
+}
+
+.bg-angry {
+  --bg-speed: 5s;
+  --bg-x: 100%;
+  --bg-y: 50%;
+}
+
+.bg-happy {
+  --bg-speed: 12s;
+  --bg-x: 100%;
+  --bg-y: 100%;
+}
+
+.bg-sad {
+  --bg-speed: 26s;
+  --bg-x: 50%;
+  --bg-y: 100%;
+}
+
+.bg-numb {
+  --bg-speed: 40s;
+  --bg-x: 55%;
+  --bg-y: 55%;
+}
+
+.bg-anxious {
+  --bg-speed: 10s;
+  --bg-x: 85%;
+  --bg-y: 50%;
+}
+.bg-calm {
+    background-image: linear-gradient(
+      90deg,
+      rgba(76, 175, 80, 1) 0%,
+      rgba(49, 220, 255, 1) 100%
+    );
+    color: #0f2f2f;
+    font-family: "Lato", sans-serif;
+  }
+
+  .bg-calm .editor {
+    color: rgba(15, 47, 47, 0.9);
+    background: rgba(255, 255, 255, 0.35);
+  }
+
+  .bg-calm .editor.writing {
+    background: rgba(255, 255, 255, 0.45);
+  }
+
+  .bg-calm .editor::placeholder {
+    color: rgba(15, 47, 47, 0.4);
+  }
+
+  .bg-calm .time-context {
+    color: rgba(15, 47, 47, 0.6);
+  }
+
+  .bg-calm .writing-indicator {
+    color: rgba(15, 47, 47, 0.5);
+  }
+
+  .bg-calm .saved-indicator {
+    color: rgba(255, 255, 255, 0.9);
+    background: rgba(15, 47, 47, 0.6);
+  }
+
+  .bg-calm .sidebar {
+    background: rgba(30, 80, 80, 0.4);
+    border-right-color: rgba(15, 47, 47, 0.3);
+  }
+
+  .bg-calm .sidebar-title {
+    color: rgba(15, 47, 47, 0.95);
+  }
+
+  .bg-calm .sidebar-item {
+    color: rgba(15, 47, 47, 0.8);
+  }
+
+  .bg-calm .sidebar-item:hover {
+    background: rgba(15, 47, 47, 0.15);
+    color: rgba(15, 47, 47, 0.95);
+  }
+
+  .bg-calm .sidebar-item.active {
+    background: rgba(15, 47, 47, 0.25);
+    color: rgba(15, 47, 47, 1);
+  }
+
+  .bg-calm .sidebar-logout {
+    border-color: rgba(15, 47, 47, 0.3);
+    background: rgba(15, 47, 47, 0.15);
+    color: rgba(15, 47, 47, 0.9);
+  }
+
+  .bg-calm .sidebar-logout:hover {
+    background: rgba(15, 47, 47, 0.25);
+    border-color: rgba(15, 47, 47, 0.4);
+  }
+  
+  .bg-angry {
+    background-image: linear-gradient(
+      135deg,
+      #692e06 0%,
+      #4a0e4e 100%
+    );
+    color: #f5caca;
+    font-family: "Arial Black", sans-serif;
+  }
+
+  .bg-angry .editor {
+    color: rgba(245, 202, 202, 0.95);
+    background: rgba(50, 20, 40, 0.5);
+  }
+
+  .bg-angry .editor.writing {
+    background: rgba(50, 20, 40, 0.6);
+  }
+
+  .bg-angry .editor::placeholder {
+    color: rgba(245, 202, 202, 0.4);
+  }
+
+  .bg-angry .time-context {
+    color: rgba(245, 202, 202, 0.6);
+  }
+
+  .bg-angry .writing-indicator {
+    color: rgba(245, 202, 202, 0.5);
+  }
+
+  .bg-angry .saved-indicator {
+    color: rgba(245, 202, 202, 0.9);
+    background: rgba(105, 46, 6, 0.7);
+  }
+
+  .bg-angry .sidebar {
+    background: rgba(50, 20, 30, 0.5);
+    border-right-color: rgba(245, 202, 202, 0.15);
+  }
+
+  .bg-angry .sidebar-title {
+    color: rgba(245, 202, 202, 0.95);
+  }
+
+  .bg-angry .sidebar-item {
+    color: rgba(245, 202, 202, 0.85);
+  }
+
+  .bg-angry .sidebar-item:hover {
+    background: rgba(245, 202, 202, 0.15);
+    color: rgba(245, 202, 202, 1);
+  }
+
+  .bg-angry .sidebar-item.active {
+    background: rgba(245, 202, 202, 0.22);
+    color: white;
+  }
+
+  .bg-angry .sidebar-logout {
+    border-color: rgba(245, 202, 202, 0.25);
+    color: rgba(245, 202, 202, 0.9);
+  }
+
+  .bg-angry .sidebar-logout:hover {
+    background: rgba(245, 202, 202, 0.18);
+    border-color: rgba(245, 202, 202, 0.35);
+  }
+  
+  .bg-happy {
+    background-image: linear-gradient(
+      80deg,
+      rgb(182, 211, 54) 0%,
+      rgb(230, 59, 230) 93%
+    );
+    color: #030303;
+    font-family: "Trebuchet MS", sans-serif;
+  }
+
+  .bg-happy .editor {
+    color: rgba(3, 3, 3, 0.9);
+    background: rgba(255, 255, 255, 0.4);
+  }
+
+  .bg-happy .editor.writing {
+    background: rgba(255, 255, 255, 0.5);
+  }
+
+  .bg-happy .editor::placeholder {
+    color: rgba(3, 3, 3, 0.4);
+  }
+
+  .bg-happy .time-context {
+    color: rgba(3, 3, 3, 0.6);
+  }
+
+  .bg-happy .writing-indicator {
+    color: rgba(3, 3, 3, 0.5);
+  }
+
+  .bg-happy .saved-indicator {
+    color: rgba(255, 255, 255, 0.95);
+    background: rgba(3, 3, 3, 0.6);
+  }
+
+  .bg-happy .sidebar {
+    background: rgba(200, 180, 50, 0.3);
+    border-right-color: rgba(3, 3, 3, 0.2);
+  }
+
+  .bg-happy .sidebar-title {
+    color: rgba(3, 3, 3, 0.95);
+  }
+
+  .bg-happy .sidebar-item {
+    color: rgba(3, 3, 3, 0.8);
+  }
+
+  .bg-happy .sidebar-item:hover {
+    background: rgba(3, 3, 3, 0.12);
+    color: rgba(3, 3, 3, 0.95);
+  }
+
+  .bg-happy .sidebar-item.active {
+    background: rgba(3, 3, 3, 0.2);
+    color: rgba(3, 3, 3, 1);
+  }
+
+  .bg-happy .sidebar-logout {
+    border-color: rgba(3, 3, 3, 0.25);
+    background: rgba(3, 3, 3, 0.12);
+    color: rgba(3, 3, 3, 0.9);
+  }
+
+  .bg-happy .sidebar-logout:hover {
+    background: rgba(3, 3, 3, 0.2);
+    border-color: rgba(3, 3, 3, 0.35);
+  }
+  
+  .bg-sad {
+    background-image: linear-gradient(
+      120deg,
+      #1c2b4a,
+      #2b3a5e8f,
+      #102c64
+    );
+    color: #d6d9e6;
+    font-family: "Times New Roman", serif;
+  }
+
+  .bg-sad .editor {
+    color: rgba(214, 217, 230, 0.95);
+    background: rgba(30, 40, 70, 0.4);
+  }
+
+  .bg-sad .editor.writing {
+    background: rgba(30, 40, 70, 0.5);
+  }
+
+  .bg-sad .editor::placeholder {
+    color: rgba(214, 217, 230, 0.4);
+  }
+
+  .bg-sad .time-context {
+    color: rgba(214, 217, 230, 0.6);
+  }
+
+  .bg-sad .writing-indicator {
+    color: rgba(214, 217, 230, 0.5);
+  }
+
+  .bg-sad .saved-indicator {
+    color: rgba(214, 217, 230, 0.95);
+    background: rgba(28, 43, 74, 0.7);
+  }
+
+  .bg-sad .sidebar {
+    background: rgba(20, 35, 60, 0.5);
+    border-right-color: rgba(214, 217, 230, 0.15);
+  }
+
+  .bg-sad .sidebar-title {
+    color: rgba(214, 217, 230, 0.95);
+  }
+
+  .bg-sad .sidebar-item {
+    color: rgba(214, 217, 230, 0.85);
+  }
+
+  .bg-sad .sidebar-item:hover {
+    background: rgba(214, 217, 230, 0.15);
+    color: rgba(214, 217, 230, 1);
+  }
+
+  .bg-sad .sidebar-item.active {
+    background: rgba(214, 217, 230, 0.22);
+    color: white;
+  }
+
+  .bg-sad .sidebar-logout {
+    border-color: rgba(214, 217, 230, 0.25);
+    color: rgba(214, 217, 230, 0.9);
+  }
+
+  .bg-sad .sidebar-logout:hover {
+    background: rgba(214, 217, 230, 0.18);
+    border-color: rgba(214, 217, 230, 0.35);
+  }
+  
+  .bg-numb {
+    background-image: linear-gradient(
+      120deg,
+      #4a4a4a,
+      #7a7a7a,
+      #969090
+    );
+    color: #030202;
+    font-family: "Courier New", monospace;
+  }
+
+  .bg-numb .editor {
+    color: rgba(20, 20, 20, 0.9);
+    background: rgba(200, 200, 200, 0.35);
+  }
+
+  .bg-numb .editor.writing {
+    background: rgba(200, 200, 200, 0.45);
+  }
+
+  .bg-numb .editor::placeholder {
+    color: rgba(20, 20, 20, 0.4);
+  }
+
+  .bg-numb .time-context {
+    color: rgba(20, 20, 20, 0.6);
+  }
+
+  .bg-numb .writing-indicator {
+    color: rgba(20, 20, 20, 0.5);
+  }
+
+  .bg-numb .saved-indicator {
+    color: rgba(240, 240, 240, 0.95);
+    background: rgba(20, 20, 20, 0.6);
+  }
+
+  .bg-numb .sidebar {
+    background: rgba(100, 100, 100, 0.35);
+    border-right-color: rgba(20, 20, 20, 0.2);
+  }
+
+  .bg-numb .sidebar-title {
+    color: rgba(20, 20, 20, 0.95);
+  }
+
+  .bg-numb .sidebar-item {
+    color: rgba(20, 20, 20, 0.8);
+  }
+
+  .bg-numb .sidebar-item:hover {
+    background: rgba(20, 20, 20, 0.12);
+    color: rgba(20, 20, 20, 0.95);
+  }
+
+  .bg-numb .sidebar-item.active {
+    background: rgba(20, 20, 20, 0.2);
+    color: rgba(20, 20, 20, 1);
+  }
+
+  .bg-numb .sidebar-logout {
+    border-color: rgba(20, 20, 20, 0.25);
+    background: rgba(20, 20, 20, 0.12);
+    color: rgba(20, 20, 20, 0.9);
+  }
+
+  .bg-numb .sidebar-logout:hover {
+    background: rgba(20, 20, 20, 0.2);
+    border-color: rgba(20, 20, 20, 0.35);
+  }
+  
+  .bg-anxious {
+    background-image: linear-gradient(
+      120deg,
+      #5e5c77,
+      #8a87b5,
+      #38374b
+    );
+    color: #111;
+    font-family: "Verdana", sans-serif;
+  }
+
+  .bg-anxious .editor {
+    color: rgba(230, 230, 240, 0.95);
+    background: rgba(40, 38, 60, 0.45);
+  }
+
+  .bg-anxious .editor.writing {
+    background: rgba(40, 38, 60, 0.55);
+  }
+
+  .bg-anxious .editor::placeholder {
+    color: rgba(230, 230, 240, 0.4);
+  }
+
+  .bg-anxious .time-context {
+    color: rgba(230, 230, 240, 0.6);
+  }
+
+  .bg-anxious .writing-indicator {
+    color: rgba(230, 230, 240, 0.5);
+  }
+
+  .bg-anxious .saved-indicator {
+    color: rgba(230, 230, 240, 0.95);
+    background: rgba(56, 55, 75, 0.7);
+  }
+
+  .bg-anxious .sidebar {
+    background: rgba(45, 43, 65, 0.5);
+    border-right-color: rgba(230, 230, 240, 0.15);
+  }
+
+  .bg-anxious .sidebar-title {
+    color: rgba(230, 230, 240, 0.95);
+  }
+
+  .bg-anxious .sidebar-item {
+    color: rgba(230, 230, 240, 0.85);
+  }
+
+  .bg-anxious .sidebar-item:hover {
+    background: rgba(230, 230, 240, 0.15);
+    color: rgba(230, 230, 240, 1);
+  }
+
+  .bg-anxious .sidebar-item.active {
+    background: rgba(230, 230, 240, 0.22);
+    color: white;
+  }
+
+  .bg-anxious .sidebar-logout {
+    border-color: rgba(230, 230, 240, 0.25);
+    color: rgba(230, 230, 240, 0.9);
+  }
+
+  .bg-anxious .sidebar-logout:hover {
+    background: rgba(230, 230, 240, 0.18);
+    border-color: rgba(230, 230, 240, 0.35);
+  }
+  
